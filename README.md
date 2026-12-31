@@ -1,4 +1,4 @@
-<a href="https://github.com/ARYrt/VirusMAPPER"><img src="banner.gif" width="100%" alt="Ary Rivillas-Torres. Claude writes some software... I make sure it runs and gives nice charts. A DNA double helix turns in a rain of bases."></a>
+<a href="https://github.com/ARYrt/VirusMAPPER"><img src="banner.gif" width="100%" alt="Ary Rivillas. Claude writes some software... I make sure it runs and gives nice charts. A DNA double helix turns in a rain of bases."></a>
 
 - **What I do:** I build Python services and AWS integrations that move data reliably between systems
 - **Degree:** B.Sc. in Biological Engineering, Universidad Nacional de Colombia, 2020
